@@ -55,5 +55,5 @@ Algoritma:
 27.	Jika memilih 0, tampilkan pesan terima kasih.
 28.	Selesai.
 
-<img width="886" height="631" alt="image" src="https://github.com/user-attachments/assets/d86642ff-b4b9-4756-a2f1-d736a4daab80" />
+<img width="886" height="631" alt="image" src="https://github.com/user-attachments/assets/4eedf74c-2bf9-430f-a945-4c5fcc5fb5e1" />
 
